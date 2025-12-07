@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">College Fee Payment</string>
+    <string name="welcome_message">Welcome to College Fee Payment System</string>
+    <string name="calculate_fee">Calculate Fee</string>
+    <string name="pay_now">Pay Now</string>
+    <string name="set_deadline">Set Fee Deadline</string>
+</resources>
